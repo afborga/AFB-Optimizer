@@ -1,0 +1,9 @@
+*.csv
+*.log
+*.lnk
+*.json
+perfil.txt
+*.tmp
+*.zip
+*.test
+zig-*/
